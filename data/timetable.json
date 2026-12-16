@@ -1,0 +1,92 @@
+[
+  {
+    "id": "mon-pg-1",
+    "day": "Mon",
+    "time": "9:30 AM – 10:30 AM",
+    "program": "playgroup",
+    "activity": "Welcome Circle & Sensory Trays",
+    "room": "Sunflower Room",
+    "mentor": "Ananya Deshmukh"
+  },
+  {
+    "id": "mon-nur-1",
+    "day": "Mon",
+    "time": "9:15 AM – 10:15 AM",
+    "program": "nursery",
+    "activity": "Jolly Phonics & Puppet Stories",
+    "room": "Banyan Studio",
+    "mentor": "Meera Krishnan"
+  },
+  {
+    "id": "tue-jkg-1",
+    "day": "Tue",
+    "time": "9:30 AM – 10:45 AM",
+    "program": "junior-kg",
+    "activity": "CVC Word Blending & Reading",
+    "room": "Rainbow Loft",
+    "mentor": "Kavita Kulkarni"
+  },
+  {
+    "id": "tue-skg-1",
+    "day": "Tue",
+    "time": "10:00 AM – 11:15 AM",
+    "program": "senior-kg",
+    "activity": "Hands-On Math & Bead Bars",
+    "room": "Oak Classroom",
+    "mentor": "Meera Krishnan"
+  },
+  {
+    "id": "wed-pg-1",
+    "day": "Wed",
+    "time": "10:00 AM – 11:00 AM",
+    "program": "playgroup",
+    "activity": "Music, Rhythm & Sand Play",
+    "room": "Courtyard Garden",
+    "mentor": "Ananya Deshmukh"
+  },
+  {
+    "id": "wed-daycare-1",
+    "day": "Wed",
+    "time": "4:00 PM – 5:15 PM",
+    "program": "daycare",
+    "activity": "Kids Yoga & Clay Modelling",
+    "room": "Activity Hall",
+    "mentor": "Roshni Nair"
+  },
+  {
+    "id": "thu-nur-1",
+    "day": "Thu",
+    "time": "9:30 AM – 10:30 AM",
+    "program": "nursery",
+    "activity": "Nature Walk & Kitchen Garden",
+    "room": "Courtyard Garden",
+    "mentor": "Roshni Nair"
+  },
+  {
+    "id": "thu-skg-1",
+    "day": "Thu",
+    "time": "10:30 AM – 11:45 AM",
+    "program": "senior-kg",
+    "activity": "Bilingual Rhymes & Journaling",
+    "room": "Oak Classroom",
+    "mentor": "Kavita Kulkarni"
+  },
+  {
+    "id": "fri-jkg-1",
+    "day": "Fri",
+    "time": "10:00 AM – 11:30 AM",
+    "program": "junior-kg",
+    "activity": "Little Chef & STEM Experiments",
+    "room": "Discovery Lab",
+    "mentor": "Kavita Kulkarni"
+  },
+  {
+    "id": "sat-daycare-1",
+    "day": "Sat",
+    "time": "10:00 AM – 12:00 PM",
+    "program": "daycare",
+    "activity": "Weekend Art & Story Theatre",
+    "room": "Activity Hall",
+    "mentor": "Ananya Deshmukh"
+  }
+]

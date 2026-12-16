@@ -1,0 +1,237 @@
+[
+  {
+    "slug": "playgroup",
+    "title": "Playgroup (Tiny Explorers)",
+    "category": "Early Years",
+    "ageGroup": "1.8 – 2.5 Years",
+    "duration": "2.5 hrs / day · Mon–Fri",
+    "ratio": "1 : 6 Teacher-Child",
+    "summary": "Sensory play, music, movement, and gentle socialisation in a warm, child-safe room.",
+    "description": [
+      "Our Playgroup is designed as a child's joyful first step outside home. Through Montessori-inspired sensory trays, rhythm circles, and free outdoor sand-and-water play, toddlers build confidence at their own pace.",
+      "Parents receive weekly photo reflections and milestone notes so you never miss a tiny breakthrough."
+    ],
+    "icon": "baby",
+    "image": {
+      "src": "/images/program-playgroup.webp",
+      "alt": "Toddlers exploring wooden Montessori blocks and sensory toys in Playgroup",
+      "width": 800,
+      "height": 600
+    },
+    "features": [
+      "Gentle 2-week parent-accompanied settling-in period",
+      "Non-toxic wooden toys & organic sensory bins",
+      "Daily music, action rhymes & puppet storytelling",
+      "Dedicated toddler washroom & diaper-friendly care"
+    ],
+    "syllabus": [
+      {
+        "module": "Sensory & Motor Discovery",
+        "topics": [
+          "Tactile sorting with natural wooden blocks",
+          "Finger painting, clay squishing & scribbling",
+          "Balance beams & soft-play obstacle paths"
+        ]
+      },
+      {
+        "module": "Language & Social Readiness",
+        "topics": [
+          "Action songs in English, Hindi & Kannada",
+          "Sharing, turn-taking & greeting rituals",
+          "Picture book read-alouds & puppet theatre"
+        ]
+      }
+    ],
+    "fee": "₹4,500 / month",
+    "registrationFee": "₹3,000 one-time kit & admission",
+    "featured": true
+  },
+  {
+    "slug": "nursery",
+    "title": "Nursery (Curious Sprouts)",
+    "category": "Early Years",
+    "ageGroup": "2.5 – 3.5 Years",
+    "duration": "3 hrs / day · Mon–Fri",
+    "ratio": "1 : 8 Teacher-Child",
+    "summary": "Phonics readiness, pre-math sorting, expressive art, and nature gardening.",
+    "description": [
+      "In Nursery, curiosity turns into structured discovery. Children explore jolly phonics sounds, number sense through bead bars, and weekly kitchen-garden watering.",
+      "Small group sizes ensure every child speaks up during circle time and feels heard."
+    ],
+    "icon": "sparkles",
+    "image": {
+      "src": "/images/program-nursery.webp",
+      "alt": "Nursery children painting and sorting colourful wooden shapes",
+      "width": 800,
+      "height": 600
+    },
+    "features": [
+      "Multi-sensory phonics & storytelling corners",
+      "Pre-math patterns, sorting & counting beads",
+      "Weekly gardening & nature walk in campus courtyard",
+      "Biannual developmental portfolio & parent meet"
+    ],
+    "syllabus": [
+      {
+        "module": "Early Literacy & Phonics",
+        "topics": [
+          "Letter sounds A–Z through songs & sandpaper letters",
+          "Vocabulary building via themed picture cards",
+          "Pre-writing strokes with chalk, sand & jumbo crayons"
+        ]
+      },
+      {
+        "module": "Numeracy & World Around Us",
+        "topics": [
+          "Counting 1–20 with tactile Montessori rods",
+          "Shapes, colours, seasons & community helpers",
+          "Origami folding & messy art studio"
+        ]
+      }
+    ],
+    "fee": "₹5,200 / month",
+    "registrationFee": "₹3,500 one-time kit & admission",
+    "featured": true
+  },
+  {
+    "slug": "junior-kg",
+    "title": "Junior KG (Bright Sparks)",
+    "category": "Kindergarten",
+    "ageGroup": "3.5 – 4.5 Years",
+    "duration": "3.5 hrs / day · Mon–Fri",
+    "ratio": "1 : 10 Teacher-Child",
+    "summary": "CVC word blending, hands-on math, early science experiments, and stage confidence.",
+    "description": [
+      "Junior KG bridges playful learning and primary-school readiness without worksheet overload. Children blend three-letter words, measure ingredients in little-chef Fridays, and ask big 'why' questions.",
+      "Weekly show-and-tell builds stage confidence and clear expression."
+    ],
+    "icon": "book-open",
+    "image": {
+      "src": "/images/program-juniorkg.webp",
+      "alt": "Junior KG students reading picture books together at a round table",
+      "width": 800,
+      "height": 600
+    },
+    "features": [
+      "Phonemic blending & guided picture-book reading",
+      "Hands-on addition, patterns & time concepts",
+      "Friday STEM experiments & Little Chef studio",
+      "Weekly Show & Tell for confident speaking"
+    ],
+    "syllabus": [
+      {
+        "module": "Reading & Expressive Writing",
+        "topics": [
+          "CVC word families & sight-word flashcards",
+          "Guided cursive-ready pencil grip & letter formation",
+          "Story sequencing & role-play theatre"
+        ]
+      },
+      {
+        "module": "Math, Logic & Discovery",
+        "topics": [
+          "Numbers 1–50, place value & simple addition",
+          "Sink-or-float, magnet play & plant life cycles",
+          "Cultural festivals & eco-habits"
+        ]
+      }
+    ],
+    "fee": "₹5,800 / month",
+    "registrationFee": "₹4,000 one-time kit & admission",
+    "featured": true
+  },
+  {
+    "slug": "senior-kg",
+    "title": "Senior KG (School Leaders)",
+    "category": "Kindergarten",
+    "ageGroup": "4.5 – 6 Years",
+    "duration": "4 hrs / day · Mon–Fri",
+    "ratio": "1 : 12 Teacher-Child",
+    "summary": "Independent reading, mental math games, bilingual rhymes, and CBSE/ICSE Grade 1 readiness.",
+    "description": [
+      "Senior KG prepares children seamlessly for top CBSE, ICSE, and IB primary schools in Bengaluru. Learners read short storybooks aloud, solve playful word problems, and collaborate on team projects.",
+      "Includes mock school-interaction readiness without exam stress."
+    ],
+    "icon": "graduation-cap",
+    "image": {
+      "src": "/images/program-seniorkg.webp",
+      "alt": "Senior KG learners collaborating on a science and blocks project",
+      "width": 800,
+      "height": 600
+    },
+    "features": [
+      "Fluent sentence reading & creative journaling",
+      "Addition, subtraction, clock & money games",
+      "Second language introduction (Hindi / Kannada)",
+      "Grade 1 transition readiness & graduation showcase"
+    ],
+    "syllabus": [
+      {
+        "module": "Language & Comprehension",
+        "topics": [
+          "Digraphs, blends & 4–5 sentence story writing",
+          "Reading comprehension & library borrowing",
+          "Conversational Hindi & Kannada songs"
+        ]
+      },
+      {
+        "module": "Numeracy & Project Inquiry",
+        "topics": [
+          "Numbers 1–100, skip counting & two-digit sums",
+          "Solar system, water conservation & neighbourhood maps",
+          "Annual science & art exhibition"
+        ]
+      }
+    ],
+    "fee": "₹6,200 / month",
+    "registrationFee": "₹4,000 one-time kit & admission",
+    "featured": false
+  },
+  {
+    "slug": "daycare",
+    "title": "Full-Day Care & After-School",
+    "category": "Daycare & Enrichment",
+    "ageGroup": "1.8 – 8 Years",
+    "duration": "8:30 AM – 6:30 PM · Mon–Sat",
+    "ratio": "1 : 6 Caregiver Ratio",
+    "summary": "Nutritious home-style meals, supervised nap time, homework support, and evening hobby clubs.",
+    "description": [
+      "Built for working parents who want peace of mind without compromising on warmth. Children enjoy freshly cooked vegetarian meals, quiet rest hours, and evening pottery, chess, or storytelling.",
+      "Live check-in updates and CCTV-monitored common areas keep families connected."
+    ],
+    "icon": "sun",
+    "image": {
+      "src": "/images/program-daycare.webp",
+      "alt": "Cosy daycare reading and rest corner with soft cushions and books",
+      "width": 800,
+      "height": 600
+    },
+    "features": [
+      "Freshly cooked nutritious lunch & evening snacks",
+      "Dedicated quiet nap room with sanitised cots",
+      "Evening hobby clubs: art, storytelling & yoga",
+      "Flexible half-day or full-day monthly plans"
+    ],
+    "syllabus": [
+      {
+        "module": "Daily Care & Wellness Rhythm",
+        "topics": [
+          "Balanced millet, dal-rice & seasonal fruit menu",
+          "Supervised hygiene, handwashing & quiet rest",
+          "Outdoor courtyard games & free reading"
+        ]
+      },
+      {
+        "module": "Evening Enrichment",
+        "topics": [
+          "Guided homework corner for primary-grade kids",
+          "Origami, clay modelling & board games",
+          "Music & bedtime-style calm circle"
+        ]
+      }
+    ],
+    "fee": "₹7,500 / month",
+    "registrationFee": "₹2,500 one-time registration",
+    "featured": false
+  }
+]

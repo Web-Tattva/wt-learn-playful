@@ -1,0 +1,63 @@
+{
+  "rows": [
+    { "key": "hours", "label": "Daily Hours" },
+    { "key": "ratio", "label": "Teacher-Child Ratio" },
+    { "key": "meals", "label": "Fresh Meals & Snacks" },
+    { "key": "clubs", "label": "Evening Hobby Clubs" },
+    { "key": "updates", "label": "Weekly Parent Updates" }
+  ],
+  "plans": [
+    {
+      "slug": "morning-preschool",
+      "name": "Morning Preschool",
+      "price": "₹5,200",
+      "period": "per month",
+      "highlight": false,
+      "summary": "Core Montessori & play-based morning programme (Playgroup to Senior KG).",
+      "ctaLabel": "Apply for Morning",
+      "ctaHref": "/admissions",
+      "values": {
+        "hours": "9:00 AM – 12:30 PM (Mon–Fri)",
+        "ratio": "1 : 8 to 1 : 12",
+        "meals": "Mid-morning fruit break",
+        "clubs": "Optional add-on",
+        "updates": "Weekly photos & notes"
+      }
+    },
+    {
+      "slug": "full-day-care",
+      "name": "Preschool + Full Daycare",
+      "badge": "Most Popular",
+      "price": "₹8,900",
+      "period": "per month",
+      "highlight": true,
+      "summary": "Morning preschool curriculum seamlessly combined with warm full-day care.",
+      "ctaLabel": "Choose Full-Day",
+      "ctaHref": "/admissions",
+      "values": {
+        "hours": "8:30 AM – 6:30 PM (Mon–Sat)",
+        "ratio": "1 : 6 to 1 : 8",
+        "meals": "Hot lunch + 2 snacks",
+        "clubs": "Art, yoga & storytelling",
+        "updates": "Daily check-in + weekly report"
+      }
+    },
+    {
+      "slug": "enrichment-club",
+      "name": "Evening & Saturday Club",
+      "price": "₹3,200",
+      "period": "per month",
+      "highlight": false,
+      "summary": "After-school homework help, clay studio, chess, and outdoor play for ages 3–8.",
+      "ctaLabel": "Book Free Trial",
+      "ctaHref": "/trial",
+      "values": {
+        "hours": "3:30 PM – 6:30 PM + Sat",
+        "ratio": "1 : 8",
+        "meals": "Nutritious evening snack",
+        "clubs": "All hobby clubs included",
+        "updates": "Bi-weekly milestone summary"
+      }
+    }
+  ]
+}

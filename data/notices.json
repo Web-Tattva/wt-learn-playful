@@ -1,0 +1,37 @@
+[
+  {
+    "id": "admissions-open-2026",
+    "title": "Admissions Open for 2026–27 Academic Year (Playgroup to Senior KG)",
+    "date": "2026-12-01",
+    "category": "Admissions",
+    "pinned": true,
+    "summary": "Limited seats available in Morning Sunshine & Sprouts batches. Book a free campus tour or trial class this week.",
+    "href": "/admissions"
+  },
+  {
+    "id": "winter-art-carnival",
+    "title": "Winter Story & Art Carnival — Saturday, 20 Dec (10 AM – 1 PM)",
+    "date": "2026-12-10",
+    "category": "Event",
+    "pinned": true,
+    "summary": "Open to families across Indiranagar! Enjoy puppet theatre, clay pottery, and millet treats with our educators.",
+    "href": "/trial"
+  },
+  {
+    "id": "republic-day-holiday",
+    "title": "Campus Closed on 26 January (Republic Day)",
+    "date": "2026-12-12",
+    "category": "Holiday",
+    "pinned": false,
+    "summary": "Regular classes and daycare resume on Tuesday, 27 January at 8:30 AM."
+  },
+  {
+    "id": "parent-teacher-meet",
+    "title": "Term 2 Portfolio & Parent-Educator Meet Schedule Released",
+    "date": "2026-12-14",
+    "category": "Circular",
+    "pinned": false,
+    "summary": "15-minute individual slots can be confirmed via the Parent Portal or front desk.",
+    "href": "/portal"
+  }
+]

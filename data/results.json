@@ -1,0 +1,35 @@
+[
+  {
+    "id": "res-aarav",
+    "title": "Aarav M. — Confident Reader",
+    "program": "senior-kg",
+    "achievement": "Transitioned smoothly to Grade 1 at National Public School, Indiranagar",
+    "metric": "Reads 40+ picture books independently",
+    "quote": "Aarav used to be shy in groups; after two terms in Senior KG he happily narrated his science project on stage.",
+    "year": "2026",
+    "icon": "graduation-cap",
+    "sample": true
+  },
+  {
+    "id": "res-diya",
+    "title": "Diya R. — Early Phonics Milestone",
+    "program": "junior-kg",
+    "achievement": "Blended 3-letter CVC words and loved Friday Little Chef math",
+    "metric": "100% joyful morning attendance",
+    "quote": "She wakes up excited for school every morning and teaches us new phonics songs at dinner!",
+    "year": "2026",
+    "icon": "sparkles",
+    "sample": true
+  },
+  {
+    "id": "res-kabir",
+    "title": "Kabir S. — Smooth Settling-In",
+    "program": "playgroup",
+    "achievement": "Settled into independent play & circle time within 10 days",
+    "metric": "1 : 6 caring teacher support",
+    "quote": "The teachers' patience during the first two weeks made all the difference for both Kabir and us.",
+    "year": "2026",
+    "icon": "heart",
+    "sample": true
+  }
+]

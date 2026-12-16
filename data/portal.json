@@ -1,0 +1,62 @@
+[
+  {
+    "id": "aarav-demo",
+    "studentName": "Aarav Sharma",
+    "parentName": "Neha & Karthik Sharma",
+    "program": "senior-kg",
+    "batchName": "Leaders Morning Batch",
+    "mentor": "Meera Krishnan",
+    "attendancePercent": 94,
+    "feeStatus": "Paid",
+    "feeAmount": "₹6,200",
+    "nextDueDate": "5 Jan 2027",
+    "milestones": [
+      {
+        "title": "Independent Picture-Book Reading",
+        "status": "Achieved",
+        "note": "Reads 4-sentence phonics stories aloud with expression."
+      },
+      {
+        "title": "Two-Digit Addition with Bead Bars",
+        "status": "Achieved",
+        "note": "Confident with place value up to 50."
+      },
+      {
+        "title": "Annual Science Showcase",
+        "status": "In Progress",
+        "note": "Preparing mini solar-system model with partner."
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "mya-demo",
+    "studentName": "Mya Nair",
+    "parentName": "Priya & Rohan Nair",
+    "program": "nursery",
+    "batchName": "Sprouts Morning Batch",
+    "mentor": "Ananya Deshmukh",
+    "attendancePercent": 91,
+    "feeStatus": "Due",
+    "feeAmount": "₹5,200",
+    "nextDueDate": "20 Dec 2026",
+    "milestones": [
+      {
+        "title": "Sandpaper Letter Sounds A–M",
+        "status": "Achieved",
+        "note": "Recognises initial sounds in picture cards."
+      },
+      {
+        "title": "Independent Lunch & Handwashing",
+        "status": "Achieved",
+        "note": "Follows classroom tidy-up routine happily."
+      },
+      {
+        "title": "Rhythm & Group Circle Sharing",
+        "status": "In Progress",
+        "note": "Loves action songs and leading morning greeting."
+      }
+    ],
+    "sample": true
+  }
+]

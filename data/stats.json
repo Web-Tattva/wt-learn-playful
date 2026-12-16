@@ -1,0 +1,32 @@
+[
+  {
+    "value": "450+",
+    "numericTarget": 450,
+    "suffix": "+",
+    "label": "Happy Little Learners",
+    "icon": "smile",
+    "sample": true
+  },
+  {
+    "value": "9+",
+    "numericTarget": 9,
+    "suffix": "+",
+    "label": "Years of Playful Learning",
+    "icon": "award",
+    "sample": true
+  },
+  {
+    "value": "1 : 8",
+    "label": "Average Teacher Ratio",
+    "icon": "users",
+    "sample": true
+  },
+  {
+    "value": "98%",
+    "numericTarget": 98,
+    "suffix": "%",
+    "label": "Parent Satisfaction",
+    "icon": "heart",
+    "sample": true
+  }
+]

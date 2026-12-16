@@ -1,0 +1,30 @@
+[
+  {
+    "question": "What is the minimum age for Playgroup admission?",
+    "answer": "Children who are 1.8 years (22 months) or older at the time of joining can start in our Playgroup. We offer a gentle 2-week parent-accompanied settling-in phase.",
+    "category": "Admissions",
+    "programs": ["playgroup"]
+  },
+  {
+    "question": "Do you provide fresh meals in Full-Day Care?",
+    "answer": "Yes. Our campus kitchen prepares fresh, warm vegetarian lunches and two seasonal fruit/millet snacks daily with zero refined sugar or packaged preservatives.",
+    "category": "Daycare & Safety",
+    "programs": ["daycare"]
+  },
+  {
+    "question": "How many children are in each classroom?",
+    "answer": "We maintain strict small-group ratios: 1:6 in Playgroup, 1:8 in Nursery, 1:10 in Junior KG, and 1:12 in Senior KG, with a dedicated female nanny/helper in every room.",
+    "category": "Curriculum",
+    "programs": ["playgroup", "nursery", "junior-kg", "senior-kg"]
+  },
+  {
+    "question": "Can we book a free trial class before enrolling?",
+    "answer": "Yes! You can book a 45-minute guided trial session on weekday mornings or Saturday mornings so your child can explore the classroom and meet our educators.",
+    "category": "Admissions"
+  },
+  {
+    "question": "Is the campus CCTV-monitored and child-safe?",
+    "answer": "All classrooms, corridors, and the courtyard are under CCTV monitoring, with rounded furniture corners, finger-guard doors, and verified staff background checks.",
+    "category": "Daycare & Safety"
+  }
+]

@@ -1,0 +1,646 @@
+{
+  "url": "https://littlebanyan.example.com",
+  "locale": "en-IN",
+  "business": {
+    "name": "Little Banyan Preschool",
+    "legalName": "Little Banyan Early Learning Pvt. Ltd.",
+    "tagline": "Playful mornings, curious minds, and warm care.",
+    "description": "Montessori-inspired preschool, kindergarten, and full-day care in Indiranagar, Bengaluru for children aged 1.8 to 8 years.",
+    "category": "childcare",
+    "foundedYear": 2017,
+    "priceRange": "₹3,200 – ₹8,900/mo"
+  },
+  "contact": {
+    "phone": "+91 80 4123 7890",
+    "whatsapp": "918041237890",
+    "whatsappMessage": "Hi! We would like to book a campus tour or free trial class at Little Banyan Preschool.",
+    "email": "admissions@example.com",
+    "address": {
+      "street": "42, 12th Main Road, HAL 2nd Stage",
+      "locality": "Indiranagar",
+      "city": "Bengaluru",
+      "region": "Karnataka",
+      "postalCode": "560008",
+      "country": "India",
+      "countryCode": "IN"
+    },
+    "geo": {
+      "lat": 12.9716,
+      "lng": 77.6412
+    },
+    "hours": [
+      {
+        "days": ["Mo", "Tu", "We", "Th", "Fr"],
+        "opens": "08:30",
+        "closes": "18:30"
+      },
+      {
+        "days": ["Sa"],
+        "opens": "09:30",
+        "closes": "13:30"
+      }
+    ],
+    "hoursNote": "Campus tours by appointment Mon–Sat, 10:00 AM – 1:00 PM."
+  },
+  "social": [
+    {
+      "platform": "instagram",
+      "url": "https://instagram.com/littlebanyan.example",
+      "label": "Instagram"
+    },
+    {
+      "platform": "youtube",
+      "url": "https://youtube.com/@littlebanyanexample",
+      "label": "YouTube"
+    }
+  ],
+  "youtube": {},
+  "nav": {
+    "main": [
+      { "label": "Programs", "href": "/programs" },
+      { "label": "Timetable", "href": "/timetable" },
+      { "label": "Faculty", "href": "/faculty" },
+      { "label": "Results", "href": "/results" },
+      { "label": "Admissions", "href": "/admissions" },
+      { "label": "Gallery", "href": "/gallery" },
+      { "label": "Portal", "href": "/portal" }
+    ],
+    "cta": {
+      "label": "Book Free Trial",
+      "href": "/trial"
+    }
+  },
+  "footer": {
+    "about": "A joyful, child-safe preschool & daycare in Indiranagar where Montessori discovery, storytelling, and outdoor garden play come together.",
+    "columns": [
+      {
+        "title": "Programs",
+        "links": [
+          { "label": "All Programs", "href": "/programs" },
+          { "label": "Weekly Timetable", "href": "/timetable" },
+          { "label": "Educators & Faculty", "href": "/faculty" },
+          { "label": "Learner Milestones", "href": "/results" }
+        ]
+      },
+      {
+        "title": "Admissions",
+        "links": [
+          { "label": "Apply Online", "href": "/admissions" },
+          { "label": "Book Free Trial", "href": "/trial" },
+          { "label": "Notices & Circulars", "href": "/notices" },
+          { "label": "Parent Portal (Demo)", "href": "/portal" }
+        ]
+      },
+      {
+        "title": "Campus",
+        "links": [
+          { "label": "Photo Gallery", "href": "/gallery" },
+          { "label": "Parent FAQs", "href": "/faq" },
+          { "label": "Contact & Map", "href": "/contact" }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Little Banyan Preschool. Demo template content."
+  },
+  "seo": {
+    "titleTemplate": "%s · Little Banyan Preschool",
+    "defaultTitle": "Little Banyan Preschool & Daycare · Indiranagar, Bengaluru",
+    "description": "Playful, Montessori-inspired preschool, kindergarten, and full-day care in Indiranagar, Bengaluru for ages 1.8 to 8 years.",
+    "keywords": [
+      "preschool bengaluru",
+      "playgroup indiranagar",
+      "montessori nursery",
+      "daycare bengaluru",
+      "kindergarten admissions"
+    ],
+    "noindex": true
+  },
+  "compliance": {
+    "cookieNotice": false,
+    "legalPages": {
+      "privacy": true,
+      "terms": true,
+      "refund": true,
+      "shipping": false
+    },
+    "legalLastUpdated": "2026-12-01",
+    "jurisdiction": "Bengaluru, Karnataka, India"
+  },
+  "features": {
+    "lite": false,
+    "smoothScroll": false,
+    "whatsappButton": true,
+    "mobileCallBar": true,
+    "themeToggle": true
+  },
+  "theme": {
+    "defaultMode": "light",
+    "colorPreset": "sunshine"
+  },
+  "demoBadge": {
+    "enabled": true,
+    "label": "Demo Template · Sample Content",
+    "href": "https://webtattva.in"
+  },
+  "forms": {
+    "endpoint": ""
+  },
+  "blocks": {
+    "notices": {
+      "eyebrow": "Campus Updates",
+      "title": "Latest Notices & Circulars",
+      "subtitle": "Admissions dates, weekend carnivals, and term reminders."
+    },
+    "stats": {
+      "eyebrow": "Our World in Numbers",
+      "title": "Trusted by Bengaluru Families",
+      "subtitle": "Small classrooms, warm educators, and joyful daily rhythms."
+    },
+    "programs": {
+      "eyebrow": "Age-Wise Learning",
+      "title": "Playful Programs for Every Stage",
+      "subtitle": "From gentle Playgroup settling-in to confident Senior KG school readiness."
+    },
+    "batches": {
+      "eyebrow": "Upcoming Intakes",
+      "title": "Open Batches & Seats Left",
+      "subtitle": "Small group sizes ensure personal attention for every child."
+    },
+    "timetable": {
+      "eyebrow": "Weekly Rhythm",
+      "title": "Classroom Timetable",
+      "subtitle": "Filter by day or program to explore a typical week."
+    },
+    "plans": {
+      "eyebrow": "Flexible Schedules",
+      "title": "Compare Care & Learning Plans",
+      "subtitle": "Transparent monthly fees with zero hidden charges."
+    },
+    "results": {
+      "eyebrow": "Growth & Milestones",
+      "title": "Little Learner Stories",
+      "subtitle": "Real-world confidence, reading joy, and smooth Grade 1 transitions."
+    },
+    "faculty": {
+      "eyebrow": "Meet the Mentors",
+      "title": "Caring, Certified Educators",
+      "subtitle": "Montessori-trained teachers and child wellness specialists."
+    },
+    "reviews": {
+      "eyebrow": "Parent Voices",
+      "title": "What Families Say",
+      "subtitle": "Honest reflections from parents in our neighbourhood."
+    },
+    "gallery": {
+      "eyebrow": "Inside Campus",
+      "title": "A Peek Into Our Playful World",
+      "subtitle": "Sunlit classrooms, kitchen garden, messy art studio, and sandpit."
+    },
+    "faq": {
+      "eyebrow": "Good to Know",
+      "title": "Frequently Asked Questions",
+      "subtitle": "Everything parents ask before their first campus visit."
+    },
+    "cta": {
+      "title": "Come Play, Explore & Meet Our Teachers",
+      "subtitle": "Book a 45-minute free trial session or apply directly for the 2026–27 batch.",
+      "primary": {
+        "label": "Book a Free Trial",
+        "href": "/trial"
+      },
+      "secondary": {
+        "label": "Apply for Admission",
+        "href": "/admissions"
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "seo": {
+        "title": "Little Banyan Preschool & Daycare · Indiranagar, Bengaluru",
+        "description": "Montessori-inspired preschool, kindergarten, and full-day care in Indiranagar, Bengaluru. Book a free trial class today."
+      },
+      "hero": {
+        "eyebrow": "Indiranagar, Bengaluru · Ages 1.8 – 8 Years",
+        "title": "Where Curiosity Grows Through Playful Discovery",
+        "subtitle": "A warm, sunlit preschool and daycare with 1:8 teacher care, Montessori wooden materials, kitchen-garden mornings, and joyful school readiness.",
+        "primaryCta": {
+          "label": "Book a Free Trial",
+          "href": "/trial"
+        },
+        "secondaryCta": {
+          "label": "Explore Programs",
+          "href": "/programs"
+        },
+        "highlights": [
+          "1:6 to 1:12 Small Ratios",
+          "Fresh Home-Style Meals",
+          "CCTV-Safe Campus"
+        ],
+        "image": {
+          "src": "/images/hero-world.webp",
+          "alt": "Happy children playing and learning together in a bright, sunlit preschool classroom",
+          "width": 1200,
+          "height": 900
+        },
+        "lottieSrc": "/lottie/sun-mascot.json",
+        "lottieLabel": "Animated smiling sun mascot",
+        "badgeText": "Admissions Open 2026–27"
+      },
+      "sections": [
+        "notices",
+        "stats",
+        "programs",
+        "batches",
+        "plans",
+        "results",
+        "reviews",
+        "faq",
+        "cta"
+      ]
+    },
+    "programs": {
+      "seo": {
+        "title": "Programs & Curriculum",
+        "description": "Explore Playgroup, Nursery, Junior KG, Senior KG, and Full-Day Care programs with fees and syllabus."
+      },
+      "header": {
+        "title": "Programs & Curriculum",
+        "subtitle": "Age-tailored early learning from 1.8 to 8 years, blending Montessori materials with joyful play."
+      },
+      "sections": [
+        "programs",
+        "plans",
+        "batches",
+        "faq",
+        "cta"
+      ],
+      "detail": {
+        "syllabusTitle": "What Your Child Explores",
+        "featuresTitle": "Program Highlights",
+        "batchesTitle": "Available Batches",
+        "ctaTitle": "Ready to Visit This Classroom?",
+        "ctaSubtitle": "Book a 45-minute free trial session or reserve a seat in the next batch."
+      }
+    },
+    "timetable": {
+      "seo": {
+        "title": "Weekly Timetable & Schedule",
+        "description": "View our Monday to Saturday classroom activities, music circles, STEM Fridays, and daycare rhythm."
+      },
+      "header": {
+        "title": "Weekly Timetable",
+        "subtitle": "A balanced rhythm of circle time, phonics, messy art, garden play, and rest."
+      },
+      "sections": [
+        "timetable",
+        "batches",
+        "cta"
+      ]
+    },
+    "faculty": {
+      "seo": {
+        "title": "Our Educators & Caregivers",
+        "description": "Meet our Montessori-certified teachers, early childhood educators, and child wellness coordinators."
+      },
+      "header": {
+        "title": "Educators & Mentors",
+        "subtitle": "Warm, patient, Montessori-trained teachers who celebrate every child's pace."
+      },
+      "sections": [
+        "faculty",
+        "stats",
+        "reviews",
+        "cta"
+      ]
+    },
+    "results": {
+      "seo": {
+        "title": "Learner Milestones & Parent Stories",
+        "description": "See how Little Banyan learners build reading confidence, social joy, and Grade 1 readiness."
+      },
+      "header": {
+        "title": "Milestones & Transformations",
+        "subtitle": "Celebrating confident speakers, curious readers, and happy first-timers."
+      },
+      "sections": [
+        "results",
+        "stats",
+        "reviews",
+        "cta"
+      ]
+    },
+    "admissions": {
+      "seo": {
+        "title": "Admissions 2026–27 · Apply Online",
+        "description": "Simple 4-step admission form for Playgroup, Nursery, Junior KG, Senior KG, and Full-Day Care."
+      },
+      "header": {
+        "title": "Admissions 2026–27",
+        "subtitle": "Complete our quick 4-step application and our admissions coordinator will confirm your campus visit."
+      },
+      "form": {
+        "eyebrow": "Online Application",
+        "title": "Apply for a Seat",
+        "subtitle": "No online payment required to submit an application."
+      },
+      "sections": [
+        "batches",
+        "plans",
+        "faq"
+      ]
+    },
+    "trial": {
+      "seo": {
+        "title": "Book a Free Trial Class",
+        "description": "Experience a 45-minute guided play and classroom session with your child before enrolling."
+      },
+      "header": {
+        "title": "Book a Free Trial Class",
+        "subtitle": "Spend 45 minutes in our classrooms, meet the teachers, and let your child explore."
+      },
+      "form": {
+        "eyebrow": "45-Min Guided Visit",
+        "title": "Pick Your Preferred Slot",
+        "subtitle": "Weekday mornings and Saturday family slots available."
+      },
+      "sections": [
+        "programs",
+        "reviews",
+        "cta"
+      ]
+    },
+    "notices": {
+      "seo": {
+        "title": "Notices, Events & Circulars",
+        "description": "Stay updated on admission dates, weekend carnivals, holidays, and parent-educator meets."
+      },
+      "header": {
+        "title": "Notices & Circulars",
+        "subtitle": "Important campus announcements, events, and academic calendar updates."
+      },
+      "sections": [
+        "notices",
+        "cta"
+      ]
+    },
+    "gallery": {
+      "seo": {
+        "title": "Campus Photo Gallery",
+        "description": "Explore our sunlit Montessori classrooms, messy art studio, kitchen garden, and shaded sandpit."
+      },
+      "header": {
+        "title": "Campus Gallery",
+        "subtitle": "Bright, child-scaled spaces designed for safe exploration and messy creativity."
+      },
+      "sections": [
+        "gallery",
+        "cta"
+      ]
+    },
+    "faq": {
+      "seo": {
+        "title": "Frequently Asked Questions",
+        "description": "Answers about age criteria, teacher-child ratios, fresh meals, CCTV safety, and trial classes."
+      },
+      "header": {
+        "title": "Parent FAQs",
+        "subtitle": "Clear answers to common questions from Bengaluru families."
+      },
+      "sections": [
+        "faq",
+        "cta"
+      ]
+    },
+    "contact": {
+      "seo": {
+        "title": "Contact & Campus Map",
+        "description": "Visit Little Banyan Preschool in Indiranagar, Bengaluru or call us to schedule a tour."
+      },
+      "header": {
+        "title": "Contact & Visit Us",
+        "subtitle": "We're tucked into a quiet, leafy lane off 12th Main, Indiranagar."
+      },
+      "form": {
+        "eyebrow": "Write to Us",
+        "title": "Send an Enquiry",
+        "subtitle": "We reply to all parent messages within one working day."
+      },
+      "info": {
+        "eyebrow": "Campus Desk",
+        "title": "Phone, Hours & Address"
+      },
+      "map": {
+        "eyebrow": "Directions",
+        "title": "Find Us in Indiranagar",
+        "subtitle": "Click below to load the interactive map."
+      },
+      "sections": [
+        "cta"
+      ]
+    },
+    "portal": {
+      "seo": {
+        "title": "Parent Portal (Demo)",
+        "description": "Preview attendance, weekly schedule, learning milestones, and fee status in our mock parent dashboard."
+      },
+      "header": {
+        "title": "Parent & Student Portal",
+        "subtitle": "Switch between sample learner profiles to preview attendance, milestones, and fee status."
+      },
+      "demoBanner": "Interactive UI-only preview using sample learner data. No login or backend required."
+    }
+  },
+  "ui": {
+    "skipToContent": "Skip to content",
+    "home": "Home",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "close": "Close",
+    "breadcrumb": "Breadcrumb",
+    "menuTitle": "Navigation",
+    "toggleTheme": "Toggle colour theme",
+    "callNow": "Call Us",
+    "whatsapp": "WhatsApp",
+    "whatsappAria": "Chat on WhatsApp",
+    "email": "Email",
+    "getDirections": "Get Directions",
+    "learnMore": "Explore Program",
+    "viewAll": "View All",
+    "backToPrograms": "All Programs",
+    "sampleBadge": "Sample",
+    "externalLinkSuffix": "(opens in new tab)",
+    "contactInfo": {
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Campus Address",
+      "hours": "Campus Hours",
+      "closed": "Closed"
+    },
+    "days": {
+      "Mo": "Monday",
+      "Tu": "Tuesday",
+      "We": "Wednesday",
+      "Th": "Thursday",
+      "Fr": "Friday",
+      "Sa": "Saturday",
+      "Su": "Sunday"
+    },
+    "map": {
+      "load": "Load Interactive Map",
+      "note": "Loads Google Maps embed from maps.google.com",
+      "iframeTitle": "Little Banyan Preschool location map"
+    },
+    "video": {
+      "play": "Play video"
+    },
+    "cookie": {
+      "message": "We use essential browser storage for theme preference.",
+      "accept": "Got it",
+      "decline": "Dismiss",
+      "policyLink": "Privacy Policy"
+    },
+    "notices": {
+      "tickerLabel": "Notice",
+      "pauseTicker": "Pause notices",
+      "playTicker": "Play notices",
+      "viewAll": "All Notices",
+      "pinned": "Pinned"
+    },
+    "programs": {
+      "allCategories": "All Stages",
+      "ageLabel": "Age Group",
+      "durationLabel": "Schedule",
+      "ratioLabel": "Care Ratio",
+      "feeLabel": "Monthly Fee",
+      "bookTrial": "Book Free Trial",
+      "applyNow": "Apply Now"
+    },
+    "batches": {
+      "seatsLeft": "seats left",
+      "lastSeats": "Filling fast",
+      "full": "Waitlist",
+      "starts": "Intake",
+      "mentor": "Lead Educator",
+      "enrollCta": "Reserve Seat"
+    },
+    "timetable": {
+      "allDays": "All Days",
+      "allPrograms": "All Programs",
+      "empty": "No sessions match the selected filters.",
+      "roomLabel": "Room"
+    },
+    "plans": {
+      "recommended": "Recommended",
+      "featureHeader": "What's Included"
+    },
+    "results": {
+      "previous": "Previous story",
+      "next": "Next story",
+      "slideOf": "of"
+    },
+    "admissions": {
+      "steps": ["Program", "Child", "Parent", "Confirm"],
+      "nextStep": "Continue",
+      "prevStep": "Back",
+      "submit": "Submit Application",
+      "submitting": "Submitting...",
+      "referenceLabel": "Reference ID",
+      "successTitle": "Application Received!",
+      "successMessage": "Thank you! Our admissions coordinator will call you within 1 working day to confirm your campus visit.",
+      "newApplication": "Submit Another Application",
+      "fields": {
+        "program": "Select Program",
+        "batch": "Preferred Batch",
+        "studentName": "Child's Full Name",
+        "studentAge": "Child's Age (e.g. 2.5 years)",
+        "parentName": "Parent / Guardian Name",
+        "phone": "Mobile Number",
+        "email": "Email Address",
+        "notes": "Allergies, nap needs or questions",
+        "consent": "I agree to be contacted regarding this admission enquiry and accept the"
+      },
+      "reviewHeading": "Review Your Application"
+    },
+    "trial": {
+      "selectProgram": "Choose Program",
+      "selectDate": "Preferred Date",
+      "selectSlot": "Choose Time Slot",
+      "slots": [
+        "10:00 AM – 10:45 AM",
+        "11:15 AM – 12:00 PM",
+        "4:00 PM – 4:45 PM"
+      ],
+      "studentName": "Child's Name",
+      "parentName": "Parent's Name",
+      "phone": "Mobile Number",
+      "email": "Email Address",
+      "consent": "I agree to receive trial class confirmation details and accept the",
+      "submit": "Confirm Free Trial",
+      "submitting": "Booking...",
+      "successTitle": "Trial Class Booked!",
+      "successMessage": "We're excited to welcome you and your little one! Please arrive 10 minutes before your slot.",
+      "referenceLabel": "Booking Reference",
+      "bookAnother": "Book Another Trial"
+    },
+    "portal": {
+      "switchProfile": "Switch Learner Profile",
+      "attendanceLabel": "Term Attendance",
+      "batchLabel": "Enrolled Batch",
+      "mentorLabel": "Lead Educator",
+      "feeStatusLabel": "Fee Status",
+      "nextDueLabel": "Next Due",
+      "scheduleHeading": "Weekly Class Schedule",
+      "milestonesHeading": "Learning Milestones",
+      "noticesHeading": "Recent Circulars",
+      "payFeeCta": "Mark Fee Paid (Demo)",
+      "payFeeDone": "Paid (Demo)"
+    },
+    "form": {
+      "labels": {
+        "name": "Your Name",
+        "phone": "Phone Number",
+        "email": "Email Address",
+        "service": "Program of Interest",
+        "message": "Your Message",
+        "consent": "I agree to be contacted regarding this enquiry and accept the"
+      },
+      "placeholders": {
+        "name": "e.g. Priya Nair",
+        "phone": "+91 98765 43210",
+        "email": "parent@example.com",
+        "message": "Tell us your child's age and preferred timing..."
+      },
+      "optional": "Optional",
+      "selectService": "Select a program",
+      "submit": "Send Message",
+      "submitting": "Sending...",
+      "successTitle": "Message Sent!",
+      "successMessage": "Thank you for writing to Little Banyan Preschool. We will get back to you shortly.",
+      "errorMessage": "Something went wrong. Please check the fields and try again.",
+      "errors": {
+        "required": "This field is required",
+        "invalidEmail": "Enter a valid email address",
+        "invalidPhone": "Enter a valid phone number",
+        "tooShort": "Please enter a bit more detail",
+        "tooLong": "Too long — please shorten slightly",
+        "consent": "Please accept the privacy policy to continue"
+      }
+    },
+    "footer": {
+      "contact": "Reach Us",
+      "legal": "Policies",
+      "followUs": "Follow Us",
+      "gstin": "GSTIN"
+    },
+    "legal": {
+      "lastUpdated": "Last updated"
+    },
+    "notFound": {
+      "code": "404",
+      "title": "Oops! This page wandered off to play",
+      "message": "The page you are looking for doesn't exist or has moved.",
+      "cta": "Back to Home"
+    }
+  }
+}

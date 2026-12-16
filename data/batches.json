@@ -1,0 +1,68 @@
+[
+  {
+    "id": "pg-morning-a",
+    "program": "playgroup",
+    "name": "Morning Sunshine Batch",
+    "days": "Mon – Fri",
+    "time": "9:30 AM – 12:00 PM",
+    "startDate": "Starts 5 Jan",
+    "totalSeats": 12,
+    "seatsLeft": 3,
+    "mentor": "Ananya Deshmukh"
+  },
+  {
+    "id": "nur-morning-a",
+    "program": "nursery",
+    "name": "Sprouts Morning Batch",
+    "days": "Mon – Fri",
+    "time": "9:00 AM – 12:00 PM",
+    "startDate": "Starts 5 Jan",
+    "totalSeats": 16,
+    "seatsLeft": 4,
+    "mentor": "Meera Krishnan"
+  },
+  {
+    "id": "nur-midday-b",
+    "program": "nursery",
+    "name": "Sprouts Mid-Morning Batch",
+    "days": "Mon – Fri",
+    "time": "10:30 AM – 1:30 PM",
+    "startDate": "Starts 19 Jan",
+    "totalSeats": 16,
+    "seatsLeft": 7,
+    "mentor": "Roshni Nair"
+  },
+  {
+    "id": "jkg-morning-a",
+    "program": "junior-kg",
+    "name": "Sparks Morning Batch",
+    "days": "Mon – Fri",
+    "time": "9:00 AM – 12:30 PM",
+    "startDate": "Starts 5 Jan",
+    "totalSeats": 18,
+    "seatsLeft": 2,
+    "mentor": "Kavita Kulkarni"
+  },
+  {
+    "id": "skg-morning-a",
+    "program": "senior-kg",
+    "name": "Leaders Morning Batch",
+    "days": "Mon – Fri",
+    "time": "8:45 AM – 12:45 PM",
+    "startDate": "Starts 5 Jan",
+    "totalSeats": 20,
+    "seatsLeft": 5,
+    "mentor": "Meera Krishnan"
+  },
+  {
+    "id": "daycare-full",
+    "program": "daycare",
+    "name": "Full-Day Care + Meals",
+    "days": "Mon – Sat",
+    "time": "8:30 AM – 6:30 PM",
+    "startDate": "Rolling Entry",
+    "totalSeats": 18,
+    "seatsLeft": 6,
+    "mentor": "Roshni Nair"
+  }
+]

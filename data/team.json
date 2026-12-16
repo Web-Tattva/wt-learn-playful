@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Meera Krishnan",
+    "role": "Head of Curriculum & Senior KG Lead",
+    "qualification": "AMI Montessori Diploma, M.A. Child Development",
+    "experience": "12+ years in early years",
+    "bio": "Designs our play-based phonics and numeracy progression so children enter primary school with joy and confidence.",
+    "sample": true
+  },
+  {
+    "name": "Ananya Deshmukh",
+    "role": "Playgroup & Sensory Lead",
+    "qualification": "ECCEd Certified, Expressive Arts Facilitator",
+    "experience": "8 years with toddlers",
+    "bio": "Specialises in gentle settling-in transitions, music circles, and tactile Montessori discovery.",
+    "sample": true
+  },
+  {
+    "name": "Kavita Kulkarni",
+    "role": "Junior KG & STEM Discovery Educator",
+    "qualification": "B.Ed. Early Childhood, Jolly Phonics Trainer",
+    "experience": "9 years teaching",
+    "bio": "Brings Friday Little Chef experiments, puppet theatre, and nature inquiry alive for curious 3–5 year olds.",
+    "sample": true
+  },
+  {
+    "name": "Roshni Nair",
+    "role": "Daycare Wellness & Enrichment Coordinator",
+    "qualification": "B.Sc. Nutrition & Child Care",
+    "experience": "7 years in child wellness",
+    "bio": "Oversees freshly cooked millet-and-fruit meal plans, nap routines, and evening yoga & art clubs.",
+    "sample": true
+  }
+]

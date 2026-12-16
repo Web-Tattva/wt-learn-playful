@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Priya & Rohan Nair",
+    "location": "Indiranagar, Bengaluru",
+    "program": "nursery",
+    "quote": "Our daughter literally runs into the courtyard every morning. The teachers know every child's temperament and never rush them.",
+    "rating": 5,
+    "sample": true
+  },
+  {
+    "name": "Sneha Deshpande",
+    "location": "Domlur, Bengaluru",
+    "program": "daycare",
+    "quote": "As working parents, the fresh home-style lunch and calm nap routine gave us complete peace of mind from week one.",
+    "rating": 5,
+    "sample": true
+  },
+  {
+    "name": "Vikram & Deepa Rao",
+    "location": "HAL 2nd Stage, Bengaluru",
+    "program": "senior-kg",
+    "quote": "Zero rote homework, yet our son is reading storybooks fluently and excited for Grade 1. Best decision we made!",
+    "rating": 5,
+    "sample": true
+  }
+]

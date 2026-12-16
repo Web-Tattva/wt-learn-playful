@@ -1,0 +1,50 @@
+[
+  {
+    "src": "/images/gallery-1.webp",
+    "alt": "Children painting with watercolours at low wooden art tables",
+    "width": 800,
+    "height": 600,
+    "caption": "Morning Messy Art & Colour Studio",
+    "category": "Art & Craft"
+  },
+  {
+    "src": "/images/gallery-2.webp",
+    "alt": "Toddlers stacking colourful wooden Montessori blocks on a soft mat",
+    "width": 800,
+    "height": 600,
+    "caption": "Montessori Block & Sensorial Corner",
+    "category": "Classrooms"
+  },
+  {
+    "src": "/images/gallery-3.webp",
+    "alt": "Preschoolers watering herbs and marigold plants in the courtyard garden",
+    "width": 800,
+    "height": 600,
+    "caption": "Kitchen Garden & Nature Discovery",
+    "category": "Outdoor Play"
+  },
+  {
+    "src": "/images/gallery-4.webp",
+    "alt": "Educator reading an illustrated picture book during circle time",
+    "width": 800,
+    "height": 600,
+    "caption": "Interactive Story Circle & Puppetry",
+    "category": "Storytime"
+  },
+  {
+    "src": "/images/gallery-5.webp",
+    "alt": "Children playing rhythm instruments together in music class",
+    "width": 800,
+    "height": 600,
+    "caption": "Rhythm, Xylophone & Movement",
+    "category": "Music & Yoga"
+  },
+  {
+    "src": "/images/gallery-6.webp",
+    "alt": "Bright sunlit courtyard play area with sandpit and climbing frame",
+    "width": 800,
+    "height": 600,
+    "caption": "Shaded Sandpit & Courtyard Play",
+    "category": "Outdoor Play"
+  }
+]
